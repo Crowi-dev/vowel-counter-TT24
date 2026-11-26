@@ -13,7 +13,6 @@ pipeline {
     environment {
         // Replace with your Docker Hub username.
         DOCKERHUB_REPO = 'crowidev/vowel_counter_tt24'
-'
     }
 
     stages {
